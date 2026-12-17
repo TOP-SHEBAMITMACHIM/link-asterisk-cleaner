@@ -26,6 +26,15 @@
 
 התוסף אמור לעבוד גם בדפדפנים אחרים מבוססי Chromium, כמו Edge ו-Brave.
 
+## גרסת Tampermonkey
+
+מי שמעדיף סקריפט במקום תוסף:
+
+1. התקינו את [Tampermonkey](https://www.tampermonkey.net/).
+2. פתחו את [קובץ הסקריפט](https://raw.githubusercontent.com/TOP-SHEBAMITMACHIM/link-asterisk-cleaner/main/link-asterisk-cleaner.user.js) ולחצו על **התקנה** (Install).
+
+מספיק להתקין אחת מהגרסאות: התוסף או הסקריפט.
+
 ## שימוש
 
 אין מה להגדיר: פשוט לוחצים על קישור. קישורים בלי כוכביות נפתחים כרגיל, ללא שינוי.
@@ -46,5 +55,6 @@
 | `manifest.json` | הגדרות התוסף (Manifest V3) |
 | `content.js` | זיהוי הלחיצה וניקוי הקישור |
 | `icon.png` | סמל התוסף |
+| `link-asterisk-cleaner.user.js` | גרסת Tampermonkey |
 
 </div>
