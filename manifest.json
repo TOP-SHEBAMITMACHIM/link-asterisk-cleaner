@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "מנקה כוכביות מקישורים",
+  "version": "2.0",
+  "description": "מסיר כוכביות מקישורים בעת לחיצה ופותח את הקישור התקין.",
+  
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_icon": "icon.png"
+  },
+  
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
